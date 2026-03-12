@@ -1,0 +1,3 @@
+// Now uses centralized helper
+const weather = await fetchWeatherData(weatherApiKey, args.district, true);
+// Returns clean, structured data
